@@ -1,6 +1,6 @@
 # TOOLS
 bat:
-https://github.com/sharkdp/bat/releases/download/v0.26.1/bat-v0.26.1-x86_64-unknown-linux-musl.tar.gz
+https://github.com/sharkdp/bat/releases/download/v0.27.0/bat-v0.27.0-x86_64-unknown-linux-musl.tar.gz
 
 eza:
 https://github.com/eza-community/eza/releases/download/v0.18.14/eza_x86_64-unknown-linux-musl.tar.gz
